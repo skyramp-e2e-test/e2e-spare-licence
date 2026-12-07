@@ -4,7 +4,7 @@ const crypto = require('crypto');
 
 // SHA-256 hex digest of the expected APP_LICENCE_KEY. Only the hash is stored
 // here; the key itself is supplied via the environment.
-const LICENCE_KEY_SHA256 = 'c54870d887d913badee98ca159c9571d4e793c3b2e592f7c8afda440bebee703';
+const LICENCE_KEY_SHA256 = 'b0dff47ce3e2bd3b671b33cac5839771caf7b180adc566a62895f81387ce13d8';
 
 function sha256Hex(value) {
   return crypto.createHash('sha256').update(value, 'utf8').digest('hex');
